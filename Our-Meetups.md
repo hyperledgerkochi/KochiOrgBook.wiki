@@ -1,7 +1,30 @@
 ## Meetup 1:  August 31st . 
 
-Registration Link : 
 
-https://forms.gle/FChiLJnms43RnGQx7
+**Organized by :** Wipro Technologies
+**Venue :** Wipro Campus Kochi
 
-## Participants:
+
+
+## GitHub Id of Participants:
+* Rohitms
+* Nithinjosephalumkal
+* albysabu9
+* sumodgeorge
+* Vinod Panicker
+
+
+## Topics Discussed:
+* Introduction to Blockchain Technology, Open Source Initiatives in Blockchain Technology – Vinod
+* Overview on TheOrgBook initiative – Vinod
+* Introduction to KochiOrgBook community project initiative – Vinod
+* KOB Team formation (Stack preference : https://forms.gle/uku11BtEk34iR4zD7 )
+
+## Action Items : 
+* Participants to confirm choice of KOB team
+* Granting access to the GitHub repo (KOB)
+* Publishing the next set of action items
+   
+  
+
+
