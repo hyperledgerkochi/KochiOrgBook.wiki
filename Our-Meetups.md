@@ -12,6 +12,7 @@
 * albysabu9
 * sumodgeorge
 * Vinod Panicker
+* EtricKombat
 
 
 ## Topics Discussed:
