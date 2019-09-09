@@ -7,7 +7,7 @@
 " target="_blank"><img src="https://img.youtube.com/vi/MnO2L6WoqD0/hqdefault.jpg" 
 alt="Hyperledger Indy Official" width="210" height="100" border="10" /></a>
 
-
+---
 
 ## _Hyperledger Indy Introduction with Indy Agents Demo_
 
@@ -15,7 +15,7 @@ alt="Hyperledger Indy Official" width="210" height="100" border="10" /></a>
 " target="_blank"><img src="https://img.youtube.com/vi/j-lM2hNq1TI/hqdefault.jpg" 
 alt="Hyperledger Indy introduction with Indy Agents Demo" width="210" height="100" border="10" /></a>
 
-
+---
 
 ## _Overview: Agents and Hyperledger Indy Part 1_
 
@@ -23,11 +23,15 @@ alt="Hyperledger Indy introduction with Indy Agents Demo" width="210" height="10
 " target="_blank"><img src="https://img.youtube.com/vi/j-lM2hNq1TI/hqdefault.jpg" 
 alt="Overview: Agents and Hyperledger Indy - Kyle Den Hartog, Evernym - Part 1" width="210" height="100" border="10" /></a>
 
+---
+
 ## _Overview: Agents and Hyperledger Indy Part 2_
 
 <a href="https://www.youtube.com/watch?v=ctwf02B722o&list=PL0MZ85B_96CFSb8YVK0GytaqH0VUcNNUV&index=1
 " target="_blank"><img src="https://img.youtube.com/vi/j-lM2hNq1TI/hqdefault.jpg" 
 alt=" Overview: Agents and Hyperledger Indy Part 2 -Kyle Den Hartog, Evernym " width="210" height="100" border="10" /></a>
+
+---
 
 ## _Cross Ledger Portable Identity with Indy & Corda - Mike Ward, R3_
 
@@ -35,6 +39,7 @@ alt=" Overview: Agents and Hyperledger Indy Part 2 -Kyle Den Hartog, Evernym " w
 " target="_blank"><img src="https://img.youtube.com/vi/j-lM2hNq1TI/hqdefault.jpg" 
 alt="Cross Ledger Portable Identity with Indy and Corda - Mike Ward, R3" width="210" height="100" border="10" />
 
+---
 
 ## _Hands-On with VON  based on Hyperledger Indy - Part 1_
 
@@ -42,6 +47,7 @@ alt="Cross Ledger Portable Identity with Indy and Corda - Mike Ward, R3" width="
 " target="_blank"><img src="https://img.youtube.com/vi/j-lM2hNq1TI/hqdefault.jpg" 
 alt="Hands-On with Verifiable Organizations Network based on Hyperledger Indy - Part 1" width="210" height="100" border="10" />
 
+---
 
 ## _Hands-On with VON based on Hyperledger Indy - Part 2_
 
@@ -49,12 +55,15 @@ alt="Hands-On with Verifiable Organizations Network based on Hyperledger Indy - 
 " target="_blank"><img src="https://img.youtube.com/vi/j-lM2hNq1TI/hqdefault.jpg" 
 alt="Hands-On with Verifiable Organizations Network based on Hyperledger Indy - Part 2" width="210" height="100" border="10" />
 
+---
+
 ## _Verifiable Organizations Network_
 
 <a href="https://www.youtube.com/watch?v=g19VNv3DAd0&t=5s
 " target="_blank"><img src="https://img.youtube.com/vi/j-lM2hNq1TI/hqdefault.jpg" 
 alt="Verifiable Organizations Network: A Production Government Deployment of Hyperledger Indy" width="210" height="100" border="10" />
 
+---
 
 ## _Demo of Omnitude Using Hyperledgy Indy and Fabric_ 
 
