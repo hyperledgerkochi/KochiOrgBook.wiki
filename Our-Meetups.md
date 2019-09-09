@@ -53,6 +53,24 @@
     
 
 
+**6.		Team Structure of KochiOrgBook**
+1. 	Green Team -
+
+       * KochiOrgBook Development
+       * Greenlight Development
+       * Wallet App (Native App) Development
+
+2. 	Blue Team –
+       * Von network 
+       * Code versioning
+       * Overall Integration
+3.	Yellow Team –
+       * Community Development & Support
+       *  Business Modeling 
+
+
+**7.	High level Project Plan**
+•	Q&A Session – Vinod & Sumod
 
 ## Action Items : 
 * Participants to confirm choice of KOB team
