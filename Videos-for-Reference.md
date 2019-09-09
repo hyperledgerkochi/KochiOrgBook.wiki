@@ -23,6 +23,12 @@ alt="Hyperledger Indy introduction with Indy Agents Demo" width="210" height="10
 " target="_blank"><img src="https://img.youtube.com/vi/j-lM2hNq1TI/hqdefault.jpg" 
 alt="Overview: Agents and Hyperledger Indy - Kyle Den Hartog, Evernym - Part 1" width="210" height="100" border="10" /></a>
 
+## Overview: Agents and Hyperledger Indy Part 2
+
+<a href="https://www.youtube.com/watch?v=ctwf02B722o&list=PL0MZ85B_96CFSb8YVK0GytaqH0VUcNNUV&index=1
+" target="_blank"><img src="https://img.youtube.com/vi/j-lM2hNq1TI/hqdefault.jpg" 
+alt=" Overview: Agents and Hyperledger Indy Part 2 -Kyle Den Hartog, Evernym " width="210" height="100" border="10" /></a>
+
 ## Cross Ledger Portable Identity with Indy and Corda - Mike Ward, R3
 
 <a href="https://www.youtube.com/watch?v=KeHbYajhizc&list=PLtOM8HWWVqQ71eHpjGHwplOOx1Go2wn3e
@@ -48,3 +54,10 @@ alt="Hands-On with Verifiable Organizations Network based on Hyperledger Indy - 
 <a href="https://www.youtube.com/watch?v=g19VNv3DAd0&t=5s
 " target="_blank"><img src="https://img.youtube.com/vi/j-lM2hNq1TI/hqdefault.jpg" 
 alt="Verifiable Organizations Network: A Production Government Deployment of Hyperledger Indy" width="210" height="100" border="10" />
+
+
+## Live Demo of Omnitude Using Hyperledgy Indy and Fabric - James Worthington, Omnitude
+
+<a href="https://www.youtube.com/watch?v=qXJfvFTgYg4&list=PL0MZ85B_96CGkWnEvdPy5sB4VRcH2XWuP&index=36&t=0s
+" target="_blank"><img src="https://img.youtube.com/vi/j-lM2hNq1TI/hqdefault.jpg" 
+alt="Live Demo of Omnitude Using Hyperledgy Indy and Fabric" width="210" height="100" border="10" />
