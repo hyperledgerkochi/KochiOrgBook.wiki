@@ -61,3 +61,5 @@ alt="Verifiable Organizations Network: A Production Government Deployment of Hyp
 <a href="https://www.youtube.com/watch?v=qXJfvFTgYg4&list=PL0MZ85B_96CGkWnEvdPy5sB4VRcH2XWuP&index=36&t=0s
 " target="_blank"><img src="https://img.youtube.com/vi/j-lM2hNq1TI/hqdefault.jpg" 
 alt="Live Demo of Omnitude Using Hyperledgy Indy and Fabric" width="210" height="100" border="10" />
+
+
