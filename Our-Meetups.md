@@ -4,7 +4,7 @@
 **Organized by :** Wipro Technologies
 **Venue :** Wipro Campus Kochi
 
-
+---
 
 ## GitHub Id of Participants:
 * Rohitms
@@ -14,6 +14,7 @@
 * Vinod Panicker
 * EtricKombat
 
+---
 
 ## Topics Discussed:
 * Introduction to Blockchain Technology, Open Source Initiatives in Blockchain Technology – Vinod
@@ -21,7 +22,7 @@
 * Introduction to KochiOrgBook community project initiative – Vinod
 * KOB Team formation (Stack preference : https://forms.gle/uku11BtEk34iR4zD7 )
 
-
+---
 
 ## Action Items : 
 * Participants to confirm choice of KOB team
@@ -30,5 +31,5 @@
    
   
 
-
+---
 
