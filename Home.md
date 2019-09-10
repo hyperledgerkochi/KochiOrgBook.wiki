@@ -3,11 +3,11 @@
 Verifiable Organization Network for the City of Kochi .
 
 
-1. **Objective of KochiOrgBook -** is a technology demonstration project to showcase the benefits of an open, unified trusted network of various public organization and association for the benefit of people and services across Kochi
+ **Objective of KochiOrgBook -** is a technology demonstration project to showcase the benefits of an open, unified trusted network of various public organization and association for the benefit of people and services across Kochi
 
 ---
 
-2. **Key Stakeholders and their potential benefits using KochiOrgBook** – 
+ **Key Stakeholders and their potential benefits using KochiOrgBook** – 
 
   * Citizens
   * Public Organization / Professional Associations
@@ -16,14 +16,14 @@ Verifiable Organization Network for the City of Kochi .
 
 ---
 
-**3. Scope of KochiOrgBook –**    
+ Scope of KochiOrgBook –**    
    * Design and deliver a Proof of Concept reference for KochiOrgBook
    * Promote the capability of Hyperledger projects for decentralized identity management
    * Build an open source community in Hyperledger Indy and Decentralized Identity at Kochi and contribute an open source project to the Hyperledger foundation      
 
 ---  
  
-****4. 	KochiOrgBook Applications consists of –****
+ 	KochiOrgBook Applications consists of –****
   * Citizens Wallet (Mobile App)
   * KOB Wallet (Association Wallet)
   * Association Registry
@@ -31,7 +31,7 @@ Verifiable Organization Network for the City of Kochi .
   * KOB tools & Utilities
 ---
 
-****5.	Technology Stack for KochiOrgBook includes -****
+	Technology Stack for KochiOrgBook includes -****
 
   * Angular / Node JS 
   * Python, Django Framework
@@ -41,7 +41,7 @@ Verifiable Organization Network for the City of Kochi .
     
 ---
 
-**6.		Team Structure of KochiOrgBook**
+		Team Structure of KochiOrgBook**
 1. 	Green Team -
 
        * KochiOrgBook Development
@@ -58,4 +58,3 @@ Verifiable Organization Network for the City of Kochi .
 ---
 
 **7.	High level Project Plan**
-•	Q&A Session – Vinod & Sumod
