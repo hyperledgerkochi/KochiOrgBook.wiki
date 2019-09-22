@@ -1,6 +1,6 @@
 ## Automated Script 
 
-Make use of the [KOB-v2.sh](https://drive.google.com/file/d/1u6LR8CvjiYjftPs3nOL5w3A9PPCR8kOa/view?usp=sharing) script for setting up KochiOrgBook Environment in you personal system
+Make use of the [KOB-v3.sh](https://drive.google.com/open?id=1Ney4I23YihI3qZjFEMXhLTSCxa0tOaWI) script for setting up KochiOrgBook Environment in you personal system
 
 ---
 
