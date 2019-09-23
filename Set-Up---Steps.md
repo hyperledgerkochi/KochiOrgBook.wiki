@@ -1,6 +1,6 @@
 ## Automated Script 
 
-Make use of the [KOB-v3.sh](https://github.com/hyperledgerkochi/KochiOrgBook/blob/master/KOB_Dev_Setup_0.1v.sh) script for setting up KochiOrgBook Environment in you personal system
+Make use of the [KOB_Dev_Setup_0.1v.sh](https://github.com/hyperledgerkochi/KochiOrgBook/blob/master/KOB_Dev_Setup_0.1v.sh) script for setting up KochiOrgBook Environment in you personal system
 
 ---
 
