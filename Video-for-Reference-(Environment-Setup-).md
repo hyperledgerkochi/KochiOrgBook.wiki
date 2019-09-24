@@ -22,6 +22,6 @@ alt="How to Install Ubuntu 18.04 LTS on VirtualBox in Windows 10 / Windows 8" wi
 <a href="https://asciinema.org/a/JEngshW33klII54JIhTpAGmmx" target="_blank"><img src="https://asciinema.org/a/JEngshW33klII54JIhTpAGmmx.svg" alt="Setting up KochiOrgBook" width="190" height="100" border="10" /></a>
 ---
 
-## _VON Network Build
+## VON Network Build
 <a href="https://asciinema.org/a/JEngshW33klII54JIhTpAGmmx" target="_blank"><img src="https://asciinema.org/a/JEngshW33klII54JIhTpAGmmx.svg" alt="Setting up VON Network" width="190" height="100" border="10" /></a>
 ---
