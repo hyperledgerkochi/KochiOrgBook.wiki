@@ -26,3 +26,5 @@ alt="How to Install Ubuntu 18.04 LTS on VirtualBox in Windows 10 / Windows 8" wi
 
 
 <script id="asciicast-JEngshW33klII54JIhTpAGmmx" src="https://asciinema.org/a/JEngshW33klII54JIhTpAGmmx.js" async></script>
+
+---
