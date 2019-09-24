@@ -20,8 +20,6 @@ alt="How to Install Ubuntu 18.04 LTS on VirtualBox in Windows 10 / Windows 8" wi
 
 ## _VON Network Build
 
-<a href="https://asciinema.org/a/JEngshW33klII54JIhTpAGmmx
-" target="_blank"><img src="https://news.bitcoin.com/wp-content/uploads/2019/09/indian-crypto-community.png" 
-alt="How to Install Ubuntu 18.04 LTS on VirtualBox in Windows 10 / Windows 8" width="190" height="100" border="10" /></a>
+[![asciicast](https://asciinema.org/a/JEngshW33klII54JIhTpAGmmx.svg)](https://asciinema.org/a/JEngshW33klII54JIhTpAGmmx)
 
 ---
