@@ -8,9 +8,9 @@
 <tr><td><a href="https://www.hyperledger.org/projects/hyperledger-indy"><img src="https://img.youtube.com/vi/MnO2L6WoqD0/hqdefault.jpg" width="300"/></a>
 </td>
 
-<td><a href="https://www.youtube.com/watch?v=llwfb5Ut5sg&t=112s"><img src="https://img.youtube.com/vi/j-lM2hNq1TI/hqdefault.jpg" width="300"/></a></td>
+<td><a href="https://www.youtube.com/watch?v=llwfb5Ut5sg&t=112s"><img src="https://img.youtube.com/vi/j-lM2hNq1TI/hqdefault.jpg" width="285"/></a></td>
 
-<td><a href="https://www.youtube.com/watch?v=P_9N-Kt1nFs&t=197s"><img src="https://img.youtube.com/vi/j-lM2hNq1TI/hqdefault.jpg" width="300"/></a></td></tr>
+<td><a href="https://www.youtube.com/watch?v=P_9N-Kt1nFs&t=197s"><img src="https://img.youtube.com/vi/j-lM2hNq1TI/hqdefault.jpg" width="285"/></a></td></tr>
 
 </table>
 
