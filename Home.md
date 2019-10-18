@@ -1,3 +1,5 @@
+<a ><img src="https://github.com/EtricKombat/KOBDevOps/blob/master/docs/assets/KOB-Logo.jpeg" width="500"/></a>
+
 ### KochiOrgBook (KOB)
 
 Verifiable Organization Network for the City of Kochi .
