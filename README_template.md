@@ -20,7 +20,7 @@
 
 ### Status of the project: 
 
-` [See lifecycle documentation](https://tsc.hyperledger.org/project-lifecycle.html) '
+` [See lifecycle documentation](https://tsc.hyperledger.org/project-lifecycle.html) `
 
 ### Solution 
 
