@@ -1,14 +1,14 @@
-| Title | <Title goes here> |
+| Title | `Title goes here` |
 |---|---|
-| Version | <Version goes here> |
+| Version | `Version goes here`  |
 
 ### Abstract 
 
- <description of the project. (less than 50 word)>
+ `description of the project. (less than 50 word)`
 
  ### Dependent Projects 
  
-  <if any, must be listed and a link to their projects should be present.>
+  `if any, must be listed and a link to their projects should be present.`
 
 ### Motivation 
 
@@ -20,7 +20,7 @@
 
 ### Status of the project: 
 
-<[See lifecycle documentation](https://tsc.hyperledger.org/project-lifecycle.html)>
+`[See lifecycle documentation](https://tsc.hyperledger.org/project-lifecycle.html)`
 
 ### Solution 
 
@@ -52,13 +52,13 @@
 
 ### Contributors
 
-<Here goes your github ids>
+`Here goes your github ids`
 
 ### Testing the project 
 
-<How to host and test the project. How to deploy and use. How does one know that it works.>
+`How to host and test the project. How to deploy and use. How does one know that it works.`
 
 ### References
 
-<References used. Links to them.>
+`References used. Links to them.`
 
