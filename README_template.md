@@ -2,24 +2,26 @@
 |---|---|
 | Version | Version goes here |
 
-## Abstract 
+### Abstract 
 
  description of the project. (less than 50 word)
 
- ## Dependent Projects 
+ ### Dependent Projects 
  
   if any, must be listed and a link to their projects should be present.
 
-## Motivation 
+### Motivation 
 
  - Motivation for this project
  - A longer justification of the project. 
  - This may be a couple of hundred words. 
  - You can talk about the current situation and how this project would help get a better result.
 
-## Status of the project: [See lifecycle documentation](https://tsc.hyperledger.org/project-lifecycle.html)
+### Status of the project: 
 
-## Solution 
+[See lifecycle documentation](https://tsc.hyperledger.org/project-lifecycle.html)
+
+### Solution 
 
 Solution to the problem addressed in the motivation section. Try to make this as detailed as possible. The topics given below are just suggestions, address only if they are relevant to your problem:
 
@@ -46,15 +48,15 @@ Solution to the problem addressed in the motivation section. Try to make this as
 - Any trademarks used in the project name or codebase
 
 
-## Contributors
+### Contributors
 
 Here goes your github ids
 
-## Testing the project 
+### Testing the project 
 
 How to host and test the project. How to deploy and use. How does one know that it works.
 
-## References
+### References
 
 References used. Links to them.
 
