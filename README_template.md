@@ -20,7 +20,8 @@
 
 ### Status of the project: 
 
-` [See lifecycle documentation](https://tsc.hyperledger.org/project-lifecycle.html) `
+`Refer the link to get an idea. You can just use a one word to show the status of the project, like - incubation`
+[See lifecycle documentation](https://tsc.hyperledger.org/project-lifecycle.html)
 
 ### Solution 
 
